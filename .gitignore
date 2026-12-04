@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Bicep-generated files
+infra/main.json
