@@ -11,3 +11,6 @@ wheels/
 
 # Bicep-generated files
 infra/main.json
+
+# Environment variables
+.env
